@@ -1,5 +1,5 @@
 
-This repo is a scratch pad of how to create rules, validate them, gain visibility into Google Cloud Armor.
+This repo is a scratch pad of how to create rules, validate them, gain visibility into Google Cloud Armor.  Hopefully you will find it useful to learn from what others have done. 
 
 ## Best Practices
 
