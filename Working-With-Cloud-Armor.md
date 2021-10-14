@@ -1,0 +1,35 @@
+
+This repo is a scratch pad of how to create rules, validate them, gain visibility into Google Cloud Armor.
+
+## Best Practices
+
+* Create spacing between each rule. You may need to insert rules, so having space to insert a rule at given priority value is powerful for when you need to add a rule.  Recommended is a minimum of 10.  For example 100, 110, 120 etc.
+ 
+* Use a default DENY in the policy.  Require the explicit allowing of all traffic, even if you want the entire internet to access it. 
+
+* Create "blocks' of related rules in based on the priority list.  You may have IP ranges or other traffic that you may wish to allow, you may be using the preconfigured expression IDs for OWASP Core Rule Set, you may have scanners etc.  By creating blocks of rules combined with spacing you now have have "sections".  For example
+     * 1000's Any explict GEOs, IPs or ASN's that should be blocked. 
+     * 2000's Trusted source systems (1010,1020,1030 etc)
+     * 3000's OWASP evaluation - 1 per rule (2010,2020,2030,2040 etc)
+     * 4000's Custom rules based on your application (3010,3020,3030 etc) 
+     * 5000's Security scanners
+     * 10000 Default permit
+     * Rule default action DENY
+
+* Manage your rule set as code by importing and exporting it.
+
+* Test your rules and logic, rules cannot be combined so the first match / action will occur. Get comfortable with CURL to test the rules for HTTP attributes.
+
+
+
+
+
+
+
+     
+     
+*
+
+
+
+## Example Rules
