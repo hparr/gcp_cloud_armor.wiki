@@ -20,15 +20,10 @@ This repo is a scratch pad of how to create rules, validate them, gain visibilit
 
 * Test your rules and logic, rules cannot be combined so the first match / action will occur. Get comfortable with CURL to test the rules for HTTP attributes.
 
+* Understand if all HTTP methods should apply to all URLs.  Filter methods that should be disallowed. 
 
+* Filter content-type for your application or API.  For example if you only accept JSON in PUTS or POST requests drop XML at the edge.
 
-
-
-
-
-     
-     
-*
 
 
 
