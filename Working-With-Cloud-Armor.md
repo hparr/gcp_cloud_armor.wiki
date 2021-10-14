@@ -1,6 +1,18 @@
 
 This repo is a scratch pad of how to create rules, validate them, gain visibility into Google Cloud Armor.  Hopefully you will find it useful to learn from what others have done. 
 
+## What is Cloud Armor?
+
+Google has published much information here.  The TL;DR is Cloud Armor is a DoS and WAF protection system built on Google's network that can protect you application from volumetric, malformed protocol or Web Application security risks. 
+
+## Is a WAF a replacement for secure coding practices?
+
+No.   A WAF is a security control to used in conjunction with proper code and patching practices.
+
+## Can I "Set it and forget it?"
+
+No. All WAFs require tuning as applications are unique. Rules should be evaluated to ensure they allow your application to function correctly prior to enforcing them.
+
 ## Best Practices
 
 * Create spacing between each rule. You may need to insert rules, so having space to insert a rule at given priority value is powerful for when you need to add a rule.  Recommended is a minimum of 10.  For example 100, 110, 120 etc.
