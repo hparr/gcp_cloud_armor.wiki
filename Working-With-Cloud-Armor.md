@@ -3,7 +3,7 @@ This repo is a scratch pad of how to create rules, validate them, gain visibilit
 
 ## What is Cloud Armor?
 
-Google has published much information here.  The TL;DR is Cloud Armor is a DoS and WAF protection system built on Google's network that can protect you application from volumetric, malformed protocol or Web Application security risks. 
+Google has published much information here.  The TL;DR is Cloud Armor is a DoS and WAF protection system built on Google's network, leveraging the same technology Google uses for security,  that can protect you application from volumetric, malformed protocol or Web Application security risks. 
 
 ## Is a WAF a replacement for secure coding practices?
 
