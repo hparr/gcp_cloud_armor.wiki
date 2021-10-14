@@ -24,6 +24,14 @@ This repo is a scratch pad of how to create rules, validate them, gain visibilit
 
 * Filter content-type for your application or API.  For example if you only accept JSON in PUTS or POST requests drop XML at the edge.
 
+* Build dashboards aligned to the application.  You want to keep track of other indicators of risk.  Application latency, CPU load etc.
+
+* Create relevant custom metrics and alerts for your application and operations team(s)
+
+* Separation of duties.  All to often a mistake can be made where the policy allows more access then necessary.
+
+* Think broadly of how attacks and redirects can be embedded.  For example if you want to secure /admin you may want to not just match /admin you may want to use contains.
+
 
 
 
